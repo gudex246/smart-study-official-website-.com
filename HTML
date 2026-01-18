@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Tutorial | Academic Support</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* --- CSS STYLES --- */
+        :root {
+            --primary-color: #0056b3;
+            --secondary-color: #00a8e8;
+            --dark-color: #333;
+            --light-color: #f4f7f6;
+            --white: #ffffff;
+            --accent-color: #ffcc00;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-color);
+            background-color: var(--white);
+            scroll-behavior: smooth;
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--white);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--dark-color);
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        #home {
+            background: linear-gradient(rgba(0,86,179,0.8), rgba(0,86,179,0.8)), url('https://images.unsplash.com/photo-1523240693567-579c48096db2?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 0 20px;
+        }
+
+        .hero-content h1 { font-size: 3.5rem; margin-bottom: 10px; }
+        .hero-content p { font-size: 1.2rem; margin-bottom: 30px; max-width: 800px; }
+
+        .btn {
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+            display: inline-block;
+            margin: 10px;
+        }
+
+        .btn-primary { background: var(--accent-color); color: var(--dark-color); }
+        .btn-outline { border: 2px solid var(--white); color: var(--white); }
+        .btn:hover { transform: translateY(-3px); opacity: 0.9; }
+
+        /* Generic Sections */
+        section { padding: 80px 10%; }
+        h2 { text-align: center; margin-bottom: 40px; font-size: 2.5rem; color: var(--primary-color); }
+        h3 { color: var(--primary-color); margin-bottom: 15px; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--light-color);
+            padding: 30px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .card:hover { background: var(--white); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+
+        /* About Section */
+        .about-content { display: flex; gap: 40px; flex-wrap: wrap; }
+        .about-text { flex: 1; min-width: 300px; }
+
+        /* Team Section */
+        .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+        .team-member { text-align: center; padding: 20px; border: 1px solid #eee; border-radius: 10px; }
+
+        /* Contact Section */
+        #contact { background: var(--light-color); text-align: center; }
+        .contact-info p { margin: 10px 0; font-size: 1.1rem; }
+
+        /* Footer */
+        footer {
+            background: var(--primary-color);
+            color: var(--white);
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            nav { flex-direction: column; }
+            nav ul { margin-top: 20px; }
+            .hero-content h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">🌐 SMART STUDY</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <div class="hero-content">
+            <h1>Smart Study Tutorial</h1>
+            <h3>Learn Smart. Study Better. Succeed Confidently.</h3>
+            <p>A digital academic support platform designed to help freshman university students overcome academic challenges through structured tutorials and mentorship.</p>
+            <div class="buttons">
+                <a href="#" class="btn btn-primary">👉 Register Now</a>
+                <a href="#services" class="btn btn-outline">Join Tutorials</a>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="grid">
+            <div class="card">
+                <h3>The Problem</h3>
+                <p>Transitioning from high school to university is difficult. Heavy course loads and new teaching styles often result in stress and low performance.</p>
+            </div>
+            <div class="card">
+                <h3>Our Solution</h3>
+                <p>A blended learning system combining offline tutorials with digital notes, MCQs, and peer-led mentorship tailored to your needs.</p>
+            </div>
+            <div class="card">
+                <h3>How It Works</h3>
+                <ol style="margin-left: 20px;">
+                    <li>Register online</li>
+                    <li>Select courses</li>
+                    <li>Access materials</li>
+                    <li>Improve your GPA</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Who We Are</h3>
+                <p>Smart Study Tutorial is a student-led initiative established to assist freshman university students in adapting to university life. We believe every student can succeed with the right tools.</p>
+                <br>
+                <h3>Our Mission</h3>
+                <p>To support freshman students by providing affordable, accessible, and high-quality academic assistance that builds confidence.</p>
+            </div>
+            <div class="about-text">
+                <h3>Our Impact</h3>
+                <ul style="list-style: none;">
+                    <li>✔ Improved GPA</li>
+                    <li>✔ Reduced academic stress</li>
+                    <li>✔ Better time management</li>
+                    <li>✔ Strong academic foundation</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Meet Our Team</h2>
+        <div class="team-grid">
+            <div class="team-member">
+                <strong>Guduru Alemayehu</strong>
+                <p>Founder & Project Lead</p>
+                <small>Agricultural Economics, Haramaya University</small>
+            </div>
+            <div class="team-member">
+                <strong>Academic Tutors</strong>
+                <p>Senior Students</p>
+            </div>
+            <div class="team-member">
+                <strong>Content Developers</strong>
+                <p>Curriculum Experts</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Weekly Tutorials</h3>
+                <p>Scheduled classes focusing on challenging course topics in small interactive groups.</p>
+            </div>
+            <div class="card">
+                <h3>Digital Materials</h3>
+                <p>Access well-organized notes, summaries, and past exam questions anywhere.</p>
+            </div>
+            <div class="card">
+                <h3>Practice Tests</h3>
+                <p>Interactive MCQs to help you assess your understanding before the real exam.</p>
+            </div>
+            <div class="card">
+                <h3>Peer Mentorship</h3>
+                <p>Receive guidance from senior students who have already mastered your courses.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-info">
+            <p>📧 <strong>Email:</strong> gudurualemayehu29@gmail.com</p>
+            <p>📞 <strong>Phone:</strong> +251 953201048</p>
+            <p>📍 <strong>Location:</strong> Haramaya University</p>
+            <p>💬 <strong>Telegram:</strong> @SmartStudyTutorial</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Smart Study Tutorial. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
